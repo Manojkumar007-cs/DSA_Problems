@@ -3,3 +3,4 @@
 Check these off as you review them!
 
 - [ ] **Two Sum** (LeetCode - Easy) | [View Solution](./LeetCode/two-sum)
+- [ ] **Minimum Deletions for At Most K Distinct Characters** (LeetCode - Easy) | [View Solution](./LeetCode/minimum-deletions-for-at-most-k-distinct-characters)
