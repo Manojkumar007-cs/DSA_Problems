@@ -11,3 +11,6 @@ All solved problems organized by pattern/category.
 
 ## Dynamic Programming
 - [Total Appeal of A String](./LeetCode/total-appeal-of-a-string) - *Hard*
+
+## Binary Search
+- [First Bad Version](./LeetCode/first-bad-version) - *Easy*
